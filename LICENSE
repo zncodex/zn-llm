@@ -1,0 +1,233 @@
+ZN-LLM Community License
+Version 1.0, 2026
+
+Copyright (c) 2026 zncodex (zncodex@gmail.com). All rights reserved.
+
+===============================================================================
+PLAIN-LANGUAGE SUMMARY (not legally binding — the terms below control)
+===============================================================================
+
+  * If you are ONE person using ZN-LLM independently — for yourself, on your
+    own projects and your own research — you may use it for FREE, and your
+    own solo work earning you money does not cost you that right.
+
+  * If a TEAM, a COMPANY, or any ORGANIZATION uses ZN-LLM — or if you use it
+    as an employee of one, under contract with one, or for the benefit of
+    one, or you build it into something an organization relies on — that use
+    requires a paid Commercial License. Contact the Licensor to obtain one.
+
+  * "Only one of our developers uses it, so it is solo" is NOT free use. One
+    person working for an organization is that organization using ZN-LLM, no
+    matter how few people touch the software.
+
+  * The Software is provided "AS IS", with NO WARRANTY of any kind. The Licensor
+    accepts ZERO responsibility and NO liability for anything that happens as a
+    result of using it — including data loss, hardware damage, downtime, or any
+    other harm. You use it entirely at your own risk.
+
+The sections below are the actual, binding license.
+
+===============================================================================
+TERMS AND CONDITIONS
+===============================================================================
+
+0. DEFINITIONS
+
+   "Software" means the ZN-LLM software and any accompanying source code,
+   binaries, documentation, and files distributed under this License, together
+   with any modifications or derivative works of it.
+
+   "Licensor" means the copyright holder named above.
+
+   "You" (or "Your") means the natural person or Organization exercising
+   rights under this License. If You exercise those rights on behalf of an
+   Organization, "You" means that Organization as well as You personally, and
+   You represent that You are authorized to bind it to this License.
+
+   "Individual Developer" means one natural person using the Software
+   independently — on their own behalf and under their own direction — and
+   not on behalf of, as an employee, member, officer, agent or contractor of,
+   under contract with, or for the benefit of an Organization. A person
+   remains an Individual Developer when their own solo work earns them money
+   (for example their own product, their own research, or their own practice),
+   subject always to the definition of Commercial Use below; but work
+   performed for, commissioned by, directed by, or delivered to an
+   Organization is not independent use, whatever that person's employment
+   status and however the work is billed.
+
+   "Organization" means any company, partnership, team of two or more
+   persons, government body, educational institution, nonprofit, association,
+   or other legal or informal entity — whether or not incorporated,
+   registered, or formed for profit — including a sole proprietorship or
+   single-member entity operating as a business, and including any two or
+   more natural persons acting together in a coordinated activity (a "Team").
+   A natural person acting for or on behalf of an Organization uses the
+   Software as that Organization.
+
+   No head count makes use independent. A person who is the only one in, or
+   the only one working for, an Organization who obtains, installs, runs, or
+   has access to the Software is not thereby an Individual Developer. That
+   person's use — on the Organization's work, systems, products, services or
+   client deliverables — is use by the Organization, and is Commercial Use.
+
+   "Commercial Use" means any use of the Software:
+     (a) by, for, within, or on behalf of an Organization; or
+     (b) by a Team; or
+     (c) by a natural person as an employee, member, officer, agent or
+         contractor of an Organization, or under contract with, commissioned
+         by, or otherwise for the benefit of an Organization, however few
+         persons use the Software; or
+     (d) in which the Software (or a product or service built on or
+         incorporating it) is operated for, supplied as part of a product or
+         service to, or relied upon in the activity of an Organization.
+
+   Redistribution that Section 1(d) permits — at no charge, with this License
+   intact — is not by itself Commercial Use by the person redistributing.
+   Whether the recipient's own use is Commercial Use is judged separately, on
+   that recipient's own facts.
+
+   "Commercial License" means a separate, paid written agreement granted by the
+   Licensor authorizing Commercial Use.
+
+1. FREE LICENSE FOR INDIVIDUAL DEVELOPERS
+
+   Subject to the terms of this License, and only for so long as You qualify as
+   an Individual Developer and Your use is NOT Commercial Use, the Licensor
+   grants You a worldwide, royalty-free, non-exclusive, non-transferable
+   license, personal to You, to:
+
+     (a) use and run the Software;
+     (b) reproduce the Software for Your own use;
+     (c) create modifications and derivative works of the Software for Your own
+         use; and
+     (d) redistribute the Software, with or without modification, at no charge,
+         provided that You comply with Section 3 (Conditions) and that each
+         recipient receives a copy of this License and is bound by it.
+
+   This free license carries no fee.
+
+2. COMMERCIAL USE REQUIRES A PAID LICENSE
+
+   Any Commercial Use of the Software is NOT permitted under Section 1 and
+   requires a Commercial License obtained from the Licensor for a fee. Without a
+   valid Commercial License, You may not engage in any Commercial Use of the
+   Software.
+
+   The free license of Section 1 follows Your status, not Your copy. If You
+   stop qualifying as an Individual Developer — by joining, being engaged by,
+   or taking on work for an Organization in which You use the Software — the
+   rights granted in Section 1 cease as to that use, and a Commercial License
+   is required for it, even for a copy You first obtained while You qualified.
+
+   Evaluation exception: an Organization may use the Software free of charge
+   solely to internally evaluate whether to obtain a Commercial License, for a
+   period not exceeding thirty (30) days, on a non-production basis.
+
+   To obtain a Commercial License, contact:  zncodex@gmail.com
+
+3. CONDITIONS (APPLY TO ALL USE)
+
+   (a) You must retain, in all copies and substantial portions of the Software,
+       this License text, the copyright notice above, and all other notices of
+       origin, authorship, and license contained in the Software.
+
+   (b) You must not remove, obscure, or alter any statement of this License or
+       of the free/commercial split it establishes.
+
+   (c) You must not use the name, trademarks, or logos of the Licensor or of
+       "ZN-LLM" to endorse or promote products without prior written
+       permission, except for factual attribution.
+
+   (d) If You redistribute the Software or a derivative work, You must make the
+       recipient aware that Commercial Use requires a separate paid license, by
+       keeping this License file intact.
+
+4. RESERVATION OF RIGHTS
+
+   All rights not expressly granted to You in this License are reserved by the
+   Licensor. This License does not grant You any rights in the Licensor's
+   trademarks, service marks, or trade names. No patent license is granted
+   except as strictly necessary to exercise the rights expressly granted in
+   Section 1 for non-Commercial Use.
+
+5. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-
+   INFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+   ERROR-FREE, UNINTERRUPTED, SECURE, OR THAT IT WILL MEET ANY PERFORMANCE,
+   LATENCY, MEMORY, OR THROUGHPUT TARGET. THE SOFTWARE MANAGES GPU AND SYSTEM
+   MEMORY AND MAY SPAWN AND CONTROL OTHER PROCESSES; YOU ASSUME ALL RISK
+   ARISING FROM ITS OPERATION ON YOUR HARDWARE AND DATA.
+
+6. LIMITATION OF LIABILITY — ZERO RESPONSIBILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL HAVE
+   NO LIABILITY AND ACCEPTS NO RESPONSIBILITY WHATSOEVER FOR ANY CLAIM, DAMAGE,
+   OR LOSS OF ANY KIND ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS
+   USE OR OPERATION, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT
+   LIABILITY, OR OTHERWISE. THIS INCLUDES, WITHOUT LIMITATION, ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES; LOSS OF
+   OR DAMAGE TO DATA, MODELS, HARDWARE, GPU, OR SYSTEM MEMORY; BUSINESS
+   INTERRUPTION; LOST PROFITS OR REVENUE; OR ANY OTHER CONSEQUENCE OF USING,
+   OR BEING UNABLE TO USE, THE SOFTWARE — EVEN IF THE LICENSOR HAS BEEN ADVISED
+   OF THE POSSIBILITY OF SUCH DAMAGES.
+
+   YOU USE THE SOFTWARE ENTIRELY AT YOUR OWN RISK. THE TOTAL AGGREGATE
+   LIABILITY OF THE LICENSOR UNDER OR IN CONNECTION WITH THIS LICENSE SHALL NOT
+   EXCEED THE AMOUNT YOU ACTUALLY PAID (IF ANY) FOR THE SOFTWARE.
+
+   Some jurisdictions do not allow the exclusion or limitation of certain
+   warranties or liabilities; in such jurisdictions the Licensor's liability is
+   limited to the smallest extent permitted by law.
+
+7. INDEMNITY
+
+   You agree to indemnify and hold the Licensor harmless from and against any
+   claim, demand, cost, or liability arising out of Your use of the Software or
+   Your breach of this License.
+
+8. TERMINATION
+
+   This License and the rights granted under it terminate automatically and
+   immediately if You breach any of its terms, including any unlicensed
+   Commercial Use. Upon termination You must cease all use of the Software and
+   destroy all copies in Your possession or control. Sections 4 through 11
+   survive termination. A Commercial License, once granted, governs its own
+   termination.
+
+9. NO OTHER RIGHTS; RELATIONSHIP TO A COMMERCIAL LICENSE
+
+   This License is not an open-source license and does not grant open-source
+   rights. If You hold a valid Commercial License from the Licensor, the terms
+   of that Commercial License govern Your Commercial Use to the extent they
+   differ from this License.
+
+10. WORLDWIDE APPLICATION; NO SINGLE GOVERNING LAW
+
+   The rights granted in Section 1, and the disclaimers and limitations in
+   Sections 5 through 7, apply worldwide. This License does not select the law
+   of any single country as its governing law and does not designate an
+   exclusive forum; the parties intend it to be valid and enforceable in every
+   jurisdiction to the maximum extent permitted by applicable local law. Any
+   dispute arising out of or relating to this License shall be resolved under
+   the law and before the courts that otherwise have proper jurisdiction over
+   the parties. Nothing in this License limits or removes any mandatory rights,
+   including consumer-protection rights, that You may have under the law of Your
+   place of residence.
+
+11. GENERAL
+
+   If any provision of this License is held unenforceable, that provision shall
+   be modified to the minimum extent necessary to make it enforceable, or if it
+   cannot be, severed, and the remaining provisions shall remain in full force.
+   The Licensor's failure to enforce any provision is not a waiver of it. This
+   License is the entire agreement between You and the Licensor concerning the
+   free use of the Software and supersedes any prior understanding on that
+   subject.
+
+===============================================================================
+For a Commercial License (teams, companies, and all other Commercial Use):
+    contact  zncodex@gmail.com
+===============================================================================
